@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sunday 6 December 2026 — The Day in World News</title>
+<!--
+  make.fun news-image-20261206 — "Sum up 6 December's world news in one image".
+  Built from DESIGN FINAL (news-image-20261206-DESIGN.md, 97.532 byte):
+  Family B navy skeleton (top-1 cinder-vale 1204), geometry POST-FIX §2.4
+  (leads 228 / DC 118 / footer 16, total exactly 1024 px), 3-pill system,
+  density 47 (13 pictured + 34 briefs), kicker 47 SOURCED STORIES.
+  HTML + CSS + inline SVG only. No external fonts, images, or network.
+  Fonts: Noto Serif Display + DejaVu Sans (system fonts on the VM).
+  Text widths measured with PIL against the real font files before writing;
+  measured deviations from DESIGN constants are listed in the builder report.
+-->
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { background:#F6F1E3; }
+  .page { width:1024px; height:1024px; margin:0 auto; background:#F6F1E3;
+    color:#1A1712; font-family:'DejaVu Sans', sans-serif; overflow:hidden; }
+
+  /* G-01 Masthead navy 0-112 */
+  .mast { height:112px; background:#132A45; padding:12px 14px 0; }
+  .kickrow { display:flex; justify-content:space-between; align-items:baseline; }
+  .kick-l { font-size:13px; font-weight:700; letter-spacing:2px; color:#C6A864; white-space:nowrap; }
+  .kick-r { font-size:13px; font-weight:700; letter-spacing:1px; color:#C9D2DE; white-space:nowrap; }
+  .dateline { font-family:'Noto Serif Display', serif; font-weight:900; font-size:58px;
+    line-height:64px; color:#F1F2ED; margin-top:6px; white-space:nowrap; }
+
+  /* G-02 Gold rule 112-115 */
+  .goldrule { height:3px; background:#C6A864; }
+
+  /* G-03 Subline pita krem 115-144 (red rule 2px at bottom) */
+  .sub { height:29px; background:#F6F1E3; border-bottom:2px solid #B3271E;
+    font-family:'Noto Serif Display', serif; font-style:italic; font-size:12px;
+    line-height:27px; color:#B3271E; text-align:center; white-space:nowrap;
+    overflow:hidden; padding:0 12px; }
+
+  /* G-04 Numbers strip navy 144-200 */
+  .nums { height:56px; background:#132A45; display:flex; }
+  .nlab { width:126px; flex:none; color:#C6A864; font-size:9px; font-weight:700;
+    letter-spacing:.3px; display:flex; align-items:center; padding-left:12px; white-space:nowrap; }
+  .ncell { flex:1; text-align:center; border-left:1px solid rgba(255,255,255,.18);
+    padding-top:3px; overflow:hidden; min-width:0; }
+  .ncell .n { font-family:'Noto Serif Display', serif; font-weight:900; font-size:30px;
+    line-height:31px; color:#F1F2ED; white-space:nowrap; }
+  .ncell .l { font-size:9px; font-weight:700; letter-spacing:.3px; color:#C9D2DE;
+    line-height:10px; height:20px; overflow:hidden; }
+
+  /* G-05 Leads 200-428 (228px) */
+  .leads { height:228px; display:flex; gap:11px; padding:0 14px; }
+  .lead { flex:1; min-width:0; background:#FCF7E8; border:1px solid #D8CDB2;
+    overflow:hidden; display:flex; flex-direction:column; }
+  .lead .art { height:70px; flex:none; position:relative; overflow:hidden; }
+  .lead .art svg { width:100%; height:100%; display:block; }
+  .lead .body { padding:3px 4px 2px; flex:1; display:flex; flex-direction:column; min-height:0; }
+  .kick { font-size:8.5px; font-weight:700; letter-spacing:1px; color:#B3271E;
+    line-height:10px; white-space:nowrap; overflow:hidden; }
+  .ltitle { font-family:'Noto Serif Display', serif; font-weight:900; font-size:20px;
+    line-height:20px; margin-top:2px; max-height:40px; overflow:hidden; }
+  .ldeck { font-size:10px; line-height:11.5px; margin-top:1.5px; max-height:34.5px; overflow:hidden; }
+  .databar { margin:1.5px -4px 0; padding:0 1px; background:#F3EDD8; font-size:7.5px;
+    font-weight:700; line-height:9px; color:#1F3350; }
+  .lwhy { font-size:9px; font-style:italic; line-height:9.5px; color:#B3271E;
+    margin-top:2px; max-height:19px; overflow:hidden; }
+  .lsrc { display:flex; align-items:center; gap:6px; margin-top:auto; padding-top:2px; min-height:11px; }
+  .lsrc .s { font-size:8px; color:#6B6355; white-space:nowrap; overflow:hidden;
+    text-overflow:ellipsis; flex:1; min-width:0; }
+
+  /* number disc + red tag on art */
+  .numc { position:absolute; top:5px; left:5px; width:20px; height:20px; border-radius:50%;
+    background:#B3271E; color:#fff; font-size:11px; font-weight:700; line-height:20px;
+    text-align:center; }
+  .tag { position:absolute; right:5px; bottom:4px; background:#B3271E; color:#fff;
+    font-size:9px; font-weight:700; letter-spacing:.5px; padding:2px 6px; white-space:nowrap; }
+
+  /* pills */
+  .pill { font-size:8px; font-weight:700; color:#fff; padding:1px 7px; border-radius:8px;
+    letter-spacing:.5px; white-space:nowrap; line-height:9px; flex:none; }
+  .pill.conf { background:#1E6B3A; }
+  .pill.dev { background:#9C3A12; }
+  .pill.sch { background:#205A8C; }
+
+  /* G-06 Strip UTC TAN 428-456 (28px) */
+  .utc { height:28px; background:#D3C4A2; display:flex; align-items:stretch; }
+  .ucell { flex:1; padding:3px 4px 0; overflow:hidden; min-width:0; }
+  .ucell .t { font-size:11px; font-weight:700; line-height:12px; color:#1A1712; white-space:nowrap; }
+  .ucell .x { font-size:9px; line-height:10px; color:#1A1712; white-space:nowrap;
+    overflow:hidden; text-overflow:ellipsis; }
+  .usep { flex:none; width:12px; color:#B3271E; font-size:9px; line-height:28px; text-align:center; }
+
+  /* G-07 Grid 456-730 (274px): 2 rows x 134px + 6px gap */
+  .grid { height:274px; padding:0 18px; }
+  .grow { height:134px; display:flex; gap:8px; }
+  .grow + .grow { margin-top:6px; }
+  .card { width:191px; flex:none; height:134px; background:#FCF7E8; border:1px solid #D8CDB2;
+    overflow:hidden; display:flex; flex-direction:column; }
+  .card .art { height:45px; flex:none; position:relative; overflow:hidden; }
+  .card .art svg { width:100%; height:100%; display:block; }
+  .card .art .numc { width:16px; height:16px; font-size:9px; line-height:16px; top:4px; left:4px; }
+  .card .body { padding:2px 4px 2px; flex:1; display:flex; flex-direction:column; min-height:0; }
+  .ctitle { font-family:'Noto Serif Display', serif; font-weight:700; font-size:14px;
+    line-height:15px; margin-top:1px; max-height:30px; overflow:hidden; }
+  .cdeck { font-size:9px; line-height:11px; margin-top:1px; max-height:22px; overflow:hidden; }
+  .cfoot { display:flex; align-items:center; gap:6px; margin-top:auto; padding-top:2px; min-height:11px; }
+  .csrc { font-size:8px; color:#6B6355; white-space:nowrap; overflow:hidden;
+    text-overflow:ellipsis; flex:1; min-width:0; }
+
+  /* G-08 Peta + briefs 730-890 (160px) */
+  .maprow { height:160px; display:flex; gap:12px; padding:0 14px; }
+  .map { width:340px; flex:none; background:#132A45; padding:3px 6px 2px;
+    display:flex; flex-direction:column; }
+  .maphead { display:flex; justify-content:space-between; font-size:10px; font-weight:700;
+    line-height:12px; letter-spacing:.5px; }
+  .maphead .mh-l { color:#F1F2ED; }
+  .maphead .mh-r { color:#C6A864; }
+  .map svg { display:block; margin-top:1px; }
+  .mapleg { font-size:8px; line-height:9.5px; color:#EDE8D8; margin-top:1px;
+    white-space:nowrap; overflow:hidden; }
+  .mapleg .ml { height:9.5px; overflow:hidden; }
+  .mapcap { font-size:7.5px; line-height:8px; color:#C9D2DE; margin-top:1px;
+    white-space:nowrap; overflow:hidden; }
+  .briefs { flex:1; min-width:0; padding-top:2px; }
+  .btitle { font-size:11px; font-weight:700; letter-spacing:1px; line-height:13px;
+    white-space:nowrap; overflow:hidden; }
+  .bcols { display:flex; gap:12px; margin-top:2px; }
+  .bcol { flex:1; min-width:0; }
+  .brief { font-size:9px; line-height:11px; height:11px; white-space:nowrap;
+    overflow:hidden; text-overflow:ellipsis; }
+  .brief .s { color:#6B6355; font-size:8px; }
+
+  /* G-09 DATE CHECK 890-1008 (118px) */
+  .dc { height:118px; margin:0 14px; border:2px solid #B3271E; padding:3px 8px 2px; }
+  .dc h2 { font-size:11px; font-weight:700; letter-spacing:.5px; color:#B3271E; line-height:12px; margin-bottom:1px; }
+  .dc .cols { display:flex; gap:12px; }
+  .dccol { flex:1; min-width:0; font-size:9px; line-height:9.5px; }
+  .dccol b { color:#B3271E; }
+
+  /* G-10 Footer 1008-1024 (16px) */
+  .foot { height:16px; padding:0 8px; font-size:7.5px; line-height:16px; color:#6B6355;
+    white-space:nowrap; overflow:hidden; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- Masthead -->
+  <div class="mast">
+    <div class="kickrow"><span class="kick-l">THE WORLD IN ONE DAY</span><span class="kick-r">47 SOURCED STORIES &middot; ALL 6 CONTINENTS &middot; ALL TIMES UTC</span></div>
+    <div class="dateline">SUNDAY, DECEMBER 6, 2026</div>
+  </div>
+  <div class="goldrule"></div>
+
+  <!-- Subline -->
+  <div class="sub">Hadjar on pole for the F1 finale &middot; Gambia results due tonight &middot; Chess Game 10 at 14:00 UTC &middot; Shanghai Marathon runs for the Majors &middot; Derby day in England &middot; Friday&rsquo;s markets slide</div>
+
+  <!-- Numbers strip -->
+  <div class="nums">
+    <div class="nlab">SUNDAY IN NUMBERS</div>
+    <div class="ncell"><div class="n">58</div><div class="l">LAPS, F1 SEASON FINALE, ABU DHABI</div></div>
+    <div class="ncell"><div class="n">1:23.956</div><div class="l">HADJAR&rsquo;S MAIDEN POLE TIME</div></div>
+    <div class="ncell"><div class="n">1,146,474</div><div class="l">REGISTERED VOTERS, GAMBIA</div></div>
+    <div class="ncell"><div class="n">5.5&ndash;3.5</div><div class="l">SINDAROV LEADS GUKESH, GAME 9</div></div>
+    <div class="ncell"><div class="n">$48,688</div><div class="l">BITCOIN, FRIDAY&rsquo;S LOW (REPORTED DEC 6)</div></div>
+    <div class="ncell"><div class="n">&minus;6,000</div><div class="l">US NOV PAYROLLS &mdash; FRIDAY&rsquo;S REPORT</div></div>
+  </div>
+
+  <!-- Leads 1-3 -->
+  <div class="leads">
+    <div class="lead">
+      <div class="art"><svg viewBox="0 0 325 70" preserveAspectRatio="xMidYMid slice">
+        <rect width="325" height="70" fill="#24344F"/>
+        <circle cx="20" cy="10" r="1.2" fill="#F7EFDB"/><circle cx="90" cy="6" r="1" fill="#F7EFDB"/><circle cx="250" cy="8" r="1.2" fill="#F7EFDB"/><circle cx="305" cy="22" r="1" fill="#F7EFDB"/>
+        <polygon points="40,8 28,52 52,52" fill="#F5C542" opacity=".14"/>
+        <rect x="39" y="8" width="2" height="44" fill="#F7EFDB"/><circle cx="40" cy="8" r="3" fill="#F5C542"/>
+        <polygon points="285,10 275,52 295,52" fill="#F5C542" opacity=".14"/>
+        <rect x="284" y="10" width="2" height="42" fill="#F7EFDB"/><circle cx="285" cy="10" r="3" fill="#F5C542"/>
+        <rect y="52" width="325" height="18" fill="#141A26"/>
+        <rect x="10" y="60" width="18" height="2" fill="#F7EFDB"/><rect x="60" y="60" width="18" height="2" fill="#F7EFDB"/><rect x="110" y="60" width="18" height="2" fill="#F7EFDB"/><rect x="250" y="60" width="18" height="2" fill="#F7EFDB"/><rect x="300" y="60" width="18" height="2" fill="#F7EFDB"/>
+        <polygon points="150,52 168,44 208,44 224,50 226,54 150,56" fill="#B3271E"/>
+        <rect x="182" y="37" width="16" height="8" fill="#1A1712"/>
+        <rect x="142" y="40" width="6" height="14" fill="#B3271E"/>
+        <rect x="224" y="50" width="8" height="4" fill="#B3271E"/>
+        <circle cx="164" cy="56" r="6" fill="#1A1712"/><circle cx="164" cy="56" r="2.5" fill="#8A8F98"/>
+        <circle cx="210" cy="56" r="6" fill="#1A1712"/><circle cx="210" cy="56" r="2.5" fill="#8A8F98"/>
+        <rect x="248" y="6" width="2" height="22" fill="#F7EFDB"/>
+        <rect x="250" y="6" width="6" height="5" fill="#F7EFDB"/><rect x="256" y="6" width="6" height="5" fill="#1A1712"/><rect x="262" y="6" width="6" height="5" fill="#F7EFDB"/>
+        <rect x="250" y="11" width="6" height="5" fill="#1A1712"/><rect x="256" y="11" width="6" height="5" fill="#F7EFDB"/><rect x="262" y="11" width="6" height="5" fill="#1A1712"/>
+      </svg><span class="numc">1</span><span class="tag">1:23.956 POLE</span></div>
+      <div class="body">
+        <div class="kick">FORMULA 1 &middot; ABU DHABI</div>
+        <div class="ltitle">HADJAR ON POLE FOR THE FINALE</div>
+        <div class="ldeck">Hadjar starts his first F1 race from pole &mdash; 1:23.956, maiden pole at his 43rd attempt &mdash; in the 58-lap finale at Yas Marina today. Antonelli second, Russell third, Verstappen fourth.</div>
+        <div class="databar">17:00 Yas Marina / 13:00 UTC &middot; 5.281 km &middot; P1 Hadjar 1:23.956 &middot; P2 +0.117 &middot; P3 +0.204 &middot; P4 +0.208 &middot; Antonelli champion 427 pts &middot; 3rd: Russell 282 &middot; Hamilton 275 &middot; Norris 274 &middot; Red Bull v McLaren level 456 pts &middot; 306.183 km</div>
+        <div class="lwhy"><b>WHY IT MATTERS</b> Every Abu Dhabi winner since 2015 won from pole, so Hadjar&rsquo;s maiden pole is his best shot at a maiden win.</div>
+        <div class="lsrc"><span class="s">AP via theScore / Formula 1 / FIA (qualifying Dec 5)</span><span class="pill sch">SCHEDULED</span></div>
+      </div>
+    </div>
+    <div class="lead">
+      <div class="art"><svg viewBox="0 0 325 70" preserveAspectRatio="xMidYMid slice">
+        <rect width="325" height="70" fill="#E8D9A0"/>
+        <circle cx="292" cy="13" r="9" fill="#F5C542"/>
+        <g fill="#1F3350">
+          <rect x="200" y="34" width="14" height="24"/><rect x="218" y="28" width="12" height="30"/>
+          <rect x="234" y="38" width="16" height="20"/><rect x="254" y="30" width="10" height="28"/>
+          <path d="M254,30 L259,20 L264,30 Z"/>
+          <rect x="272" y="40" width="18" height="18"/><rect x="294" y="36" width="12" height="22"/>
+        </g>
+        <rect y="58" width="325" height="12" fill="#8A6D1B"/>
+        <circle cx="66" cy="28" r="5" fill="#1A1712"/>
+        <polygon points="60,34 72,34 78,52 54,52" fill="#1A1712"/>
+        <polygon points="72,38 88,46 84,50 70,44" fill="#1A1712"/>
+        <circle cx="118" cy="30" r="5" fill="#F7EFDB" stroke="#1A1712" stroke-width="1"/>
+        <ellipse cx="118" cy="50" rx="26" ry="7" fill="#B3271E"/>
+        <rect x="92" y="50" width="52" height="10" fill="#B3271E"/>
+        <rect x="92" y="53" width="52" height="3" fill="#F7EFDB"/>
+        <rect x="168" y="42" width="24" height="16" fill="#F6F1E3" stroke="#1F3350" stroke-width="1.5"/>
+        <rect x="176" y="46" width="8" height="2" fill="#1F3350"/>
+        <rect x="194" y="46" width="22" height="12" fill="#F6F1E3" stroke="#1F3350" stroke-width="1.5"/>
+      </svg><span class="numc">2</span><span class="tag">RESULTS TONIGHT</span></div>
+      <div class="body">
+        <div class="kick">THE GAMBIA &middot; ELECTION</div>
+        <div class="ltitle">GAMBIA AWAITS THE VERDICT</div>
+        <div class="ldeck">1,146,474 Gambians voted Saturday on whether Adama Barrow wins a third term. Results are expected Sunday night; the count is manual after the IEC shelved its digital system.</div>
+        <div class="databar">1,146,474 voters &middot; 7 candidates &middot; 1,773 stations &middot; polls 08:00&ndash;17:00 GMT Sat 5 Dec &middot; Barrow 37.9% / Darboe 24.2% (CepRass, Nov)</div>
+        <div class="lwhy"><b>WHY IT MATTERS</b> Barrow seeks a third term; 86% backed a two-term cap in a 2024 survey &mdash; opposition split three ways.</div>
+        <div class="lsrc"><span class="s">Reuters (BANJUL, Dec 5) / AP (Dec 5)</span><span class="pill sch">SCHEDULED</span></div>
+      </div>
+    </div>
+    <div class="lead">
+      <div class="art"><svg viewBox="0 0 325 70" preserveAspectRatio="xMidYMid slice">
+        <rect width="325" height="70" fill="#234434"/>
+        <polygon points="110,0 170,0 205,70 75,70" fill="#F5C542" opacity=".12"/>
+        <circle cx="42" cy="20" r="12" fill="#F7EFDB"/>
+        <path d="M42,20 L42,10 M42,20 L50,24" stroke="#1A1712" stroke-width="1.5"/>
+        <rect y="62" width="325" height="8" fill="#5B7A99"/>
+        <path d="M0,66 Q20,63 40,66 T80,66 T120,66 T160,66 T200,66 T240,66 T280,66 T325,66" stroke="#F7EFDB" stroke-width="1" fill="none"/>
+        <rect x="212" y="18" width="48" height="48" fill="#1A1712"/>
+        <g fill="#F6F1E3">
+          <rect x="212" y="18" width="12" height="12"/><rect x="236" y="18" width="12" height="12"/>
+          <rect x="224" y="30" width="12" height="12"/><rect x="248" y="30" width="12" height="12"/>
+          <rect x="212" y="42" width="12" height="12"/><rect x="236" y="42" width="12" height="12"/>
+          <rect x="224" y="54" width="12" height="12"/><rect x="248" y="54" width="12" height="12"/>
+        </g>
+        <g fill="#F7EFDB">
+          <circle cx="150" cy="30" r="6"/>
+          <polygon points="144,38 156,38 160,52 140,52"/>
+          <rect x="138" y="52" width="24" height="4"/>
+        </g>
+        <g fill="#1A1712">
+          <circle cx="240" cy="14" r="4"/>
+          <polygon points="236,19 244,19 246,28 234,28"/>
+          <rect x="233" y="28" width="14" height="3"/>
+        </g>
+      </svg><span class="numc">3</span><span class="tag">5.5&ndash;3.5</span></div>
+      <div class="body">
+        <div class="kick">CHESS &middot; WORLD CHAMPIONSHIP</div>
+        <div class="ltitle">GUKESH MUST WIN GAME 10</div>
+        <div class="ldeck">Gukesh, two points down at 5.5&ndash;3.5, has White against Javokhir Sindarov in Game 10 today, 15:00 CET (14:00 UTC). Sindarov needs two points from five games to take the crown.</div>
+        <div class="databar">Score 5.5&ndash;3.5 Sindarov &middot; Game 9 drawn, 41 moves (Dec 4) &middot; 14 games, first to 7.5 &middot; Gukesh White in 3 of last 5</div>
+        <div class="lwhy"><b>WHY IT MATTERS</b> Gukesh went all-in with the Modern Defence in Game 9 and escaped by a blunder &mdash; now he must win with White.</div>
+        <div class="lsrc"><span class="s">Chess.com / Lichess / FIDE (Game 9 report, Dec 4)</span><span class="pill sch">SCHEDULED</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- UTC strip -->
+  <div class="utc">
+    <div class="ucell"><div class="t">01:40 UTC</div><div class="x">Hofu Marathon starts, Japan</div></div>
+    <div class="usep">&diams;</div>
+    <div class="ucell"><div class="t">07:15 UTC</div><div class="x">Valencia Marathon starts</div></div>
+    <div class="usep">&diams;</div>
+    <div class="ucell"><div class="t">13:00 UTC</div><div class="x">F1 lights out, Abu Dhabi</div></div>
+    <div class="usep">&diams;</div>
+    <div class="ucell"><div class="t">14:00 UTC</div><div class="x">Chess Game 10, Geneva</div></div>
+    <div class="usep">&diams;</div>
+    <div class="ucell"><div class="t">16:30 UTC</div><div class="x">Tottenham vs Arsenal</div></div>
+    <div class="usep">&diams;</div>
+    <div class="ucell"><div class="t">17:00 UTC</div><div class="x">CFP bracket revealed, ESPN</div></div>
+  </div>
+
+  <!-- Grid 4-13 -->
+  <div class="grid">
+    <div class="grow">
+      <div class="card">
+        <div class="art"><svg viewBox="0 0 191 45" preserveAspectRatio="xMidYMid slice">
+          <rect width="191" height="45" fill="#E9C46A"/>
+          <g fill="#1F3350">
+            <rect x="8" y="18" width="10" height="20"/><rect x="22" y="12" width="8" height="26"/>
+            <rect x="34" y="20" width="12" height="18"/><path d="M52,38 L56,8 L60,38 Z"/>
+            <circle cx="56" cy="6" r="3"/><circle cx="56" cy="14" r="2.5"/>
+            <rect x="66" y="16" width="14" height="22"/><rect x="84" y="22" width="10" height="16"/>
+          </g>
+          <rect y="38" width="191" height="7" fill="#1A1712"/>
+          <rect x="120" y="40" width="14" height="2" fill="#F7EFDB"/><rect x="150" y="40" width="14" height="2" fill="#F7EFDB"/>
+          <circle cx="120" cy="28" r="3.5" fill="#B3271E"/><polygon points="117,32 123,32 126,38 114,38" fill="#B3271E"/>
+          <circle cx="140" cy="26" r="3.5" fill="#1F3350"/><polygon points="137,30 143,30 146,38 134,38" fill="#1F3350"/>
+          <circle cx="160" cy="28" r="3.5" fill="#F7EFDB"/><polygon points="157,32 163,32 166,38 154,38" fill="#F7EFDB"/>
+        </svg><span class="numc">4</span><span class="tag">30TH EDITION</span></div>
+        <div class="body">
+          <div class="kick">ATHLETICS &middot; MARATHON</div>
+          <div class="ctitle">Shanghai runs for the Majors</div>
+          <div class="cdeck">Kosgei, Cheptegei headline the 30th Shanghai Marathon, 07:00 CST today.</div>
+          <div class="cfoot"><span class="csrc">World Athletics / SportPesa</span><span class="pill sch">SCHEDULED</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="art"><svg viewBox="0 0 191 45" preserveAspectRatio="xMidYMid slice">
+          <rect width="191" height="45" fill="#1F3350"/>
+          <circle cx="20" cy="8" r="2" fill="#F5C542"/><circle cx="170" cy="8" r="2" fill="#F5C542"/><circle cx="95" cy="6" r="2" fill="#F5C542"/>
+          <g transform="rotate(-18 95 24)"><rect x="20" y="18" width="150" height="12" fill="#B3271E"/><rect x="20" y="18" width="150" height="4" fill="#F7EFDB"/><rect x="20" y="26" width="150" height="4" fill="#F7EFDB"/></g>
+          <g transform="rotate(18 95 24)"><rect x="20" y="18" width="150" height="12" fill="#2E5EA8"/><rect x="20" y="18" width="150" height="4" fill="#F7EFDB"/><rect x="20" y="26" width="150" height="4" fill="#F7EFDB"/></g>
+        </svg><span class="numc">5</span><span class="tag">16:30 UTC</span></div>
+        <div class="body">
+          <div class="kick">FOOTBALL &middot; PREMIER LEAGUE</div>
+          <div class="ctitle">Derby day in England</div>
+          <div class="cdeck">Tottenham vs Arsenal, 16:30 UTC, closes Matchweek 14.</div>
+          <div class="cfoot"><span class="csrc">NBC Sports / TNT Sports / Premier League fixtures</span><span class="pill sch">SCHEDULED</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="art"><svg viewBox="0 0 191 45" preserveAspectRatio="xMidYMid slice">
+          <rect width="191" height="45" fill="#F0E6C8"/>
+          <rect x="10" y="6" width="112" height="33" fill="#FCF7E8" stroke="#1F3350" stroke-width="1.5"/>
+          <g fill="none" stroke="#1F3350" stroke-width="1">
+            <rect x="18" y="11" width="20" height="7"/><rect x="42" y="11" width="20" height="7"/><rect x="66" y="11" width="20" height="7"/><rect x="90" y="11" width="20" height="7"/>
+            <rect x="18" y="21" width="20" height="7"/><rect x="42" y="21" width="20" height="7"/><rect x="66" y="21" width="20" height="7"/><rect x="90" y="21" width="20" height="7"/>
+            <rect x="18" y="31" width="20" height="7"/><rect x="42" y="31" width="20" height="7"/><rect x="66" y="31" width="20" height="7"/><rect x="90" y="31" width="20" height="7"/>
+          </g>
+          <g transform="rotate(-18 155 24)">
+            <ellipse cx="155" cy="24" rx="19" ry="11" fill="#8C564B"/>
+            <path d="M148,20 l14,8 M152,17 l6,3 M158,22 l6,3" stroke="#F7EFDB" stroke-width="1.2" fill="none"/>
+          </g>
+        </svg><span class="numc">6</span><span class="tag">12 TEAMS</span></div>
+        <div class="body">
+          <div class="kick">AMERICAN FOOTBALL &middot; CFP</div>
+          <div class="ctitle">The 12-team bracket is set today</div>
+          <div class="cdeck">CFP reveals its 12-team field and final Top 25 on ESPN, noon ET (17:00 UTC).</div>
+          <div class="cfoot"><span class="csrc">NBC Sports / ESPN Press Room</span><span class="pill sch">SCHEDULED</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="art"><svg viewBox="0 0 191 45" preserveAspectRatio="xMidYMid slice">
+          <rect width="191" height="45" fill="#1A1712"/>
+          <g stroke="#2E2E38" stroke-width="1"><line x1="0" y1="15" x2="191" y2="15"/><line x1="0" y1="30" x2="191" y2="30"/><line x1="64" y1="0" x2="64" y2="45"/><line x1="128" y1="0" x2="128" y2="45"/></g>
+          <polyline points="8,10 45,16 82,12 118,26 152,20 184,36" stroke="#B3271E" stroke-width="3" fill="none"/>
+          <polygon points="184,36 176,32 178,40" fill="#B3271E"/>
+          <g fill="#3A3A46"><ellipse cx="60" cy="36" rx="26" ry="7"/><circle cx="86" cy="30" r="6"/><polygon points="84,25 90,20 92,26"/></g>
+          <polygon points="150,6 156,16 144,16" fill="#B3271E"/><polygon points="170,10 176,20 164,20" fill="#B3271E"/>
+        </svg><span class="numc">7</span><span class="tag">&minus;1.47%</span></div>
+        <div class="body">
+          <div class="kick">MARKETS &middot; FRIDAY&rsquo;S CLOSE</div>
+          <div class="ctitle">Wall Street slides on jobs shock</div>
+          <div class="cdeck">S&amp;P 500 &minus;1.47% to 7,297.07; Bitcoin $48,688, Friday&rsquo;s close, reported Dec 6.</div>
+          <div class="cfoot"><span class="csrc">stockmarketwatch / WSJ / Kimkj commodity review</span><span class="pill conf">CONFIRMED</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="art"><svg viewBox="0 0 191 45" preserveAspectRatio="xMidYMid slice">
+          <rect width="191" height="45" fill="#C96A12"/>
+          <circle cx="160" cy="12" r="10" fill="#B3271E"/>
+          <rect y="28" width="191" height="17" fill="#8C564B"/>
+          <polyline points="20,30 34,38 30,44" stroke="#5A3226" stroke-width="1.5" fill="none"/>
+          <polyline points="90,30 104,36 100,44" stroke="#5A3226" stroke-width="1.5" fill="none"/>
+          <polyline points="150,32 162,40 158,45" stroke="#5A3226" stroke-width="1.5" fill="none"/>
+          <rect x="14" y="6" width="6" height="22" fill="#F7EFDB"/><rect x="15.5" y="16" width="3" height="12" fill="#B3271E"/><circle cx="17" cy="30" r="5" fill="#B3271E"/>
+          <polygon points="60,8 68,20 52,20" fill="#F5C542"/>
+        </svg><span class="numc">8</span><span class="tag">46&deg;C</span></div>
+        <div class="body">
+          <div class="kick">AUSTRALIA &middot; WEATHER</div>
+          <div class="ctitle">Australia bakes on: 46&deg;C inland</div>
+          <div class="cdeck">Birdsville forecast 46&deg;C as heatwave rolls on; fire danger high in NSW.</div>
+          <div class="cfoot"><span class="csrc">Reuters (SYDNEY, Dec 5) / ABC / Bureau of Meteorology</span><span class="pill dev">DEVELOPING</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="grow">
+      <div class="card">
+        <div class="art"><svg viewBox="0 0 191 45" preserveAspectRatio="xMidYMid slice">
+          <rect width="191" height="45" fill="#1F3350"/>
+          <circle cx="14" cy="7" r="2" fill="#F5C542"/><circle cx="177" cy="7" r="2" fill="#F5C542"/>
+          <rect x="13" y="7" width="2" height="14" fill="#F7EFDB"/><rect x="176" y="7" width="2" height="14" fill="#F7EFDB"/>
+          <g transform="rotate(-15 92 26)">
+            <ellipse cx="92" cy="26" rx="21" ry="12" fill="#8C564B"/>
+            <g stroke="#F7EFDB" stroke-width="1.2"><line x1="84" y1="22" x2="100" y2="30"/><line x1="86" y1="20" x2="88" y2="24"/><line x1="90" y1="21" x2="92" y2="25"/><line x1="94" y1="23" x2="96" y2="27"/></g>
+          </g>
+          <rect x="146" y="8" width="34" height="17" fill="#F7EFDB"/>
+          <text x="163" y="21" font-family="'Noto Serif Display',serif" font-weight="900" font-size="12" fill="#1A1712" text-anchor="middle">12</text>
+        </svg><span class="numc">9</span><span class="tag">12 GAMES</span></div>
+        <div class="body">
+          <div class="kick">AMERICAN FOOTBALL &middot; NFL</div>
+          <div class="ctitle">Twelve games, one Sunday night</div>
+          <div class="cdeck">Twelve games from 1:00 PM ET, headlined by 10-1 49ers at the Giants.</div>
+          <div class="cfoot"><span class="csrc">NFL schedules / Paramount+ / Essentially Sports</span><span class="pill sch">SCHEDULED</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="art"><svg viewBox="0 0 191 45" preserveAspectRatio="xMidYMid slice">
+          <rect width="191" height="45" fill="#F0E6C8"/>
+          <rect x="18" y="32" width="64" height="6" fill="#B3271E"/>
+          <rect x="24" y="24" width="52" height="8" fill="#E8722A"/>
+          <rect x="30" y="16" width="40" height="8" fill="#F5C542"/>
+          <rect x="38" y="10" width="24" height="6" fill="#B3271E"/>
+          <circle cx="50" cy="8" r="3" fill="#B3271E"/>
+          <rect x="110" y="22" width="60" height="16" fill="#FCF7E8" stroke="#1F3350" stroke-width="1"/>
+          <line x1="120" y1="22" x2="120" y2="38" stroke="#1F3350"/><line x1="140" y1="22" x2="140" y2="38" stroke="#1F3350"/><line x1="160" y1="22" x2="160" y2="38" stroke="#1F3350"/>
+          <rect y="38" width="191" height="2.5" fill="#FF9933"/><rect y="40.5" width="191" height="2.5" fill="#F7EFDB"/><rect y="43" width="191" height="2" fill="#138808"/>
+        </svg><span class="numc">10</span><span class="tag">DAY 3 OF 3</span></div>
+        <div class="body">
+          <div class="kick">INDIA &middot; POLITICS</div>
+          <div class="ctitle">Modi closes the police chiefs&rsquo; meet</div>
+          <div class="cdeck">Modi closes police chiefs&rsquo; meet in Tirupati; prays in Madurai, 4:45 PM IST.</div>
+          <div class="cfoot"><span class="csrc">PMO via The Hindu BusinessLine / IANS / PTI</span><span class="pill sch">SCHEDULED</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="art"><svg viewBox="0 0 191 45" preserveAspectRatio="xMidYMid slice">
+          <rect width="191" height="45" fill="#24344F"/>
+          <g transform="rotate(-16 95 22)"><rect x="15" y="16" width="160" height="12" fill="#2E5EA8"/><rect x="15" y="16" width="160" height="4" fill="#F7EFDB"/><rect x="15" y="24" width="160" height="4" fill="#F7EFDB"/></g>
+          <g transform="rotate(16 95 22)"><rect x="15" y="16" width="160" height="12" fill="#F5C542"/><rect x="15" y="16" width="160" height="4" fill="#1A1712"/><rect x="15" y="24" width="160" height="4" fill="#1A1712"/></g>
+          <g fill="#F7EFDB"><circle cx="20" cy="40" r="1.5"/><circle cx="40" cy="42" r="1.5"/><circle cx="150" cy="40" r="1.5"/><circle cx="170" cy="42" r="1.5"/></g>
+        </svg><span class="numc">11</span><span class="tag">FIRST SINCE 2023</span></div>
+        <div class="body">
+          <div class="kick">FOOTBALL &middot; EUROPE</div>
+          <div class="ctitle">Revierderby returns</div>
+          <div class="cdeck">Schalke vs Dortmund, 14:30 UTC, first since March 2023.</div>
+          <div class="cfoot"><span class="csrc">Nexus Europa / footballgroundguide / Bundesliga fixtures</span><span class="pill sch">SCHEDULED</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="art"><svg viewBox="0 0 191 45" preserveAspectRatio="xMidYMid slice">
+          <rect width="191" height="45" fill="#2E3A67"/>
+          <rect x="128" y="6" width="36" height="22" fill="#F7EFDB" stroke="#B3271E" stroke-width="1.5"/>
+          <rect x="136" y="28" width="20" height="3" fill="#E8722A"/>
+          <line x1="140" y1="31" x2="138" y2="38" stroke="#F7EFDB"/><line x1="146" y1="31" x2="146" y2="38" stroke="#F7EFDB"/><line x1="152" y1="31" x2="154" y2="38" stroke="#F7EFDB"/>
+          <circle cx="52" cy="26" r="12" fill="#E8722A"/>
+          <path d="M40,26 Q52,20 64,26 M46,16 Q52,26 46,36 M58,16 Q52,26 58,36" stroke="#1A1712" stroke-width="1.2" fill="none"/>
+          <rect y="38" width="191" height="7" fill="#8A6D1B"/>
+        </svg><span class="numc">12</span><span class="tag">7 GAMES</span></div>
+        <div class="body">
+          <div class="kick">BASKETBALL &middot; NBA</div>
+          <div class="ctitle">Lakers visit the Thunder</div>
+          <div class="cdeck">Seven games tip off, headlined by 17-5 Lakers at Oklahoma City (7:00 PM ET).</div>
+          <div class="cfoot"><span class="csrc">Sportradar / NBA schedule / theprecedentmedia</span><span class="pill sch">SCHEDULED</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="art"><svg viewBox="0 0 191 45" preserveAspectRatio="xMidYMid slice">
+          <rect width="191" height="45" fill="#E8722A"/>
+          <circle cx="95" cy="13" r="9" fill="#F5C542"/>
+          <g fill="#FCF7E8"><ellipse cx="40" cy="30" rx="26" ry="10"/><ellipse cx="130" cy="26" rx="30" ry="12"/><rect x="158" y="10" width="4" height="26"/></g>
+          <rect y="38" width="191" height="7" fill="#1A1712"/>
+          <circle cx="60" cy="30" r="3" fill="#1A1712"/><polygon points="57,33 63,33 66,38 54,38" fill="#1A1712"/>
+          <circle cx="85" cy="28" r="3" fill="#1A1712"/><polygon points="82,31 88,31 91,38 79,38" fill="#1A1712"/>
+        </svg><span class="numc">13</span><span class="tag">08:15 CET</span></div>
+        <div class="body">
+          <div class="kick">ATHLETICS &middot; MARATHON</div>
+          <div class="ctitle">Valencia chases fast times</div>
+          <div class="cdeck">Valencia starts 08:15 CET; Tesfay (PB 2:10:51) heads the women&rsquo;s field.</div>
+          <div class="cfoot"><span class="csrc">MyBESTRuns (Dec 3) / World Athletics</span><span class="pill sch">SCHEDULED</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Map + briefs -->
+  <div class="maprow">
+    <div class="map">
+      <div class="maphead"><span class="mh-l">WHERE IT HAPPENED</span><span class="mh-r">PINS 1&ndash;13</span></div>
+      <svg viewBox="0 0 328 92" width="328" height="92">
+        <rect width="328" height="92" fill="#132A45"/>
+        <g stroke="rgba(255,255,255,.07)" stroke-width="1">
+          <line x1="41" y1="0" x2="41" y2="92"/><line x1="82" y1="0" x2="82" y2="92"/><line x1="123" y1="0" x2="123" y2="92"/>
+          <line x1="164" y1="0" x2="164" y2="92"/><line x1="205" y1="0" x2="205" y2="92"/><line x1="246" y1="0" x2="246" y2="92"/><line x1="287" y1="0" x2="287" y2="92"/>
+          <line x1="0" y1="23" x2="328" y2="23"/><line x1="0" y1="69" x2="328" y2="69"/>
+        </g>
+        <line x1="0" y1="46" x2="328" y2="46" stroke="rgba(255,255,255,.15)" stroke-width="1" stroke-dasharray="4 3"/>
+        <g fill="#7F9C72">
+          <path d="M6,20 L24,8 L52,5 L84,8 L96,16 L90,26 L72,30 L64,40 L52,42 L44,50 L32,44 L16,44 L6,34 Z"/>
+          <path d="M102,4 L112,2 L116,8 L106,11 Z"/>
+          <path d="M86,48 L106,46 L116,52 L110,66 L102,80 L94,72 L86,60 Z"/>
+          <path d="M156,14 L170,9 L180,13 L176,22 L164,26 L154,21 Z"/>
+          <path d="M158,32 L184,29 L196,37 L192,50 L182,62 L170,58 L158,46 Z"/>
+          <path d="M184,12 L228,5 L278,7 L304,13 L298,24 L278,28 L258,36 L238,32 L218,40 L198,34 L186,24 Z"/>
+          <ellipse cx="250" cy="44" rx="4" ry="2"/><ellipse cx="262" cy="48" rx="5" ry="2"/>
+          <path d="M266,56 L294,54 L302,60 L294,68 L270,66 Z"/>
+        </g>
+        <g font-family="'DejaVu Sans',sans-serif" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central">
+          <circle cx="214" cy="34" r="6.5" fill="#B3271E" stroke="#F6F1E3" stroke-width="1"/><text x="214" y="34" font-size="8">1</text>
+          <circle cx="149" cy="39" r="6.5" fill="#B3271E" stroke="#F6F1E3" stroke-width="1"/><text x="149" y="39" font-size="8">2</text>
+          <circle cx="176" cy="15" r="6.5" fill="#B3271E" stroke="#F6F1E3" stroke-width="1"/><text x="176" y="15" font-size="8">3</text>
+          <circle cx="274" cy="30" r="6.5" fill="#B3271E" stroke="#F6F1E3" stroke-width="1"/><text x="274" y="30" font-size="8">4</text>
+          <circle cx="150" cy="11" r="6.5" fill="#B3271E" stroke="#F6F1E3" stroke-width="1"/><text x="150" y="11" font-size="8">5</text>
+          <circle cx="102" cy="17" r="6.5" fill="#B3271E" stroke="#F6F1E3" stroke-width="1"/><text x="102" y="17" font-size="8">6</text>
+          <circle cx="291" cy="59" r="6.5" fill="#B3271E" stroke="#F6F1E3" stroke-width="1"/><text x="291" y="59" font-size="8">8</text>
+          <circle cx="88" cy="29" r="6.5" fill="#B3271E" stroke="#F6F1E3" stroke-width="1"/><text x="88" y="29" font-size="8">9</text>
+          <circle cx="237" cy="39" r="6.5" fill="#B3271E" stroke="#F6F1E3" stroke-width="1"/><text x="237" y="39" font-size="7">10</text>
+          <circle cx="158" cy="26" r="6.5" fill="#B3271E" stroke="#F6F1E3" stroke-width="1"/><text x="158" y="26" font-size="7">11</text>
+          <circle cx="72" cy="30" r="6.5" fill="#B3271E" stroke="#F6F1E3" stroke-width="1"/><text x="72" y="30" font-size="7">12</text>
+          <circle cx="174" cy="30" r="6.5" fill="#B3271E" stroke="#F6F1E3" stroke-width="1"/><text x="174" y="30" font-size="7">13</text>
+        </g>
+      </svg>
+      <div class="mapleg">
+        <div class="ml">1 F1 Abu Dhabi &middot; 2 Gambia results &middot; 3 Chess Game 10 &middot; 4 Shanghai Marathon</div>
+        <div class="ml">5 Premier League &middot; 6 CFP bracket &middot; 8 Australia heatwave &middot; 9 NFL Sunday</div>
+        <div class="ml">10 Modi in Tirupati &middot; 11 European football &middot; 12 NBA Sunday</div>
+        <div class="ml">13 Valencia Marathon &middot; 7 Markets: no pin</div>
+      </div>
+      <div class="mapcap">All 6 continents mapped &middot; Pins match stories 1&ndash;13 &middot; 7 Markets: no pin (Friday&rsquo;s close)</div>
+    </div>
+    <div class="briefs">
+      <div class="btitle">AND ALSO &mdash; STORIES 14&ndash;47 &middot; 34 MORE BRIEFS</div>
+      <div class="bcols">
+        <div class="bcol">
+          <div class="brief"><b>14. ASIA &mdash; Hofu Marathon, 57th edition, starts 10:40 JST</b> <span class="s">(Japan.co.jp)</span></div>
+          <div class="brief"><b>15. ASIA &mdash; JLPT Japanese test held worldwide today, 2nd sitting of 2026</b> <span class="s">(jlpt.jp)</span></div>
+          <div class="brief"><b>16. ASIA &mdash; A-League Sunday: Wellington vs Adelaide 13:00 AEDT; Sydney FC vs Melbourne Victory 17:00 AEDT</b> <span class="s">(A-League)</span></div>
+          <div class="brief"><b>17. ASIA &mdash; Sheffield Shield final day: NSW vs WA at SCG; Victoria vs Queensland at MCG</b> <span class="s">(Cricket Australia)</span></div>
+          <div class="brief"><b>18. ASIA &mdash; F2 feature race Abu Dhabi 13:15 local; AZM GT Trophy race 2 at 11:15</b> <span class="s">(Formula 1)</span></div>
+          <div class="brief"><b>19. ASIA &mdash; Virgin Australia Dec 7 crew action looms; rebooking window covers Dec 6/8 flights</b> <span class="s">(TWU/Virgin)</span></div>
+          <div class="brief"><b>20. ASIA &mdash; Bondi Beach airspace curbs 15:00&ndash;22:30 AEDT today, CASA</b> <span class="s">(CASA)</span></div>
+          <div class="brief"><b>21. ASIA &mdash; Sensex Friday close 83,796.94, reported Dec 6</b> <span class="s">(BSE)</span></div>
+          <div class="brief"><b>22. ASIA &mdash; &lsquo;Christmas with Delta&rsquo; premieres on Stan tonight</b> <span class="s">(Stan)</span></div>
+          <div class="brief"><b>23. ASIA &mdash; Dylan Gossett closes On The Steps at Sydney Opera House tonight</b> <span class="s">(Opera House)</span></div>
+          <div class="brief"><b>24. ASIA &mdash; FORMA wraps in Sydney: Don West, Jordan Rakei, free yoga Sunday</b> <span class="s">(FORMA)</span></div>
+          <div class="brief"><b>25. ASIA &mdash; Hoodoo Gurus close Live at the Gardens, Melbourne, tonight</b> <span class="s">(Live at the Gardens)</span></div>
+        </div>
+        <div class="bcol">
+          <div class="brief"><b>26. MARKETS &mdash; Bitcoin Friday close $48,688, below $50k first time since Aug 2024</b> <span class="s">(WSJ)</span></div>
+          <div class="brief"><b>27. MARKETS &mdash; Gold Friday close $3,783/oz, up on the week</b> <span class="s">(Kimkj/Celsmar)</span></div>
+          <div class="brief"><b>28. MARKETS &mdash; Brent $91.63, WTI $83.15 at Friday&rsquo;s close</b> <span class="s">(Kimkj/Celsmar)</span></div>
+          <div class="brief"><b>29. MARKETS &mdash; US Nov jobs: payrolls &minus;6,000, unemployment 4.0%</b> <span class="s">(US Labor Dept)</span></div>
+          <div class="brief"><b>30. MARKETS &mdash; US 10-year yield ~5.00% at Friday&rsquo;s close after jobs report</b> <span class="s">(WiseGold/Reuters)</span></div>
+          <div class="brief"><b>31. EUROPE &mdash; Serie A Sunday: Genoa vs Torino 11:30 UTC; Juventus vs Udinese 17:00 UTC</b> <span class="s">(Serie A)</span></div>
+          <div class="brief"><b>32. EUROPE &mdash; Ligue 1 Sunday: Marseille vs Nice 19:45 UTC; Rennes vs Brest</b> <span class="s">(Ligue 1)</span></div>
+          <div class="brief"><b>33. EUROPE &mdash; Ajax vs Utrecht, Eredivisie, 13:30 UTC</b> <span class="s">(Eredivisie)</span></div>
+          <div class="brief"><b>34. EUROPE &mdash; Hero World Challenge final round, TV from 16:00 UTC</b> <span class="s">(PGA Tour)</span></div>
+          <div class="brief"><b>35. EUROPE &mdash; ILT20: Dubai Capitals vs Desert Vipers 14:30 UTC</b> <span class="s">(ILT20)</span></div>
+          <div class="brief"><b>36. EUROPE &mdash; Premiership Rugby: Sale Sharks vs Exeter Chiefs 15:00 UTC</b> <span class="s">(Premiership)</span></div>
+        </div>
+        <div class="bcol">
+          <div class="brief"><b>37. EUROPE &mdash; Burnley vs Preston North End, Championship, 12:00 UTC</b> <span class="s">(EFL)</span></div>
+          <div class="brief"><b>38. EUROPE &mdash; FA Cup: four ties on Sunday&rsquo;s slate</b> <span class="s">(FA)</span></div>
+          <div class="brief"><b>39. EUROPE &mdash; La Liga Sunday: Osasuna vs Elche; Getafe vs Valencia; Atl&eacute;tico vs Betis 20:00 UTC</b> <span class="s">(La Liga)</span></div>
+          <div class="brief"><b>40. AMERICAS &mdash; Fed meets Tue&ndash;Wed Dec 8&ndash;9; traders price 25bp hike at 91.3%</b> <span class="s">(CME FedWatch)</span></div>
+          <div class="brief"><b>41. AMERICAS &mdash; PHLX semiconductor index &minus;6.40% at Friday&rsquo;s close</b> <span class="s">(stockmarketwatch)</span></div>
+          <div class="brief"><b>42. AMERICAS &mdash; VIX jumped ~17% at Friday&rsquo;s close</b> <span class="s">(stockmarketwatch)</span></div>
+          <div class="brief"><b>43. AMERICAS &mdash; Crypto Fear &amp; Greed 4/100, record low; liquidations near $1B</b> <span class="s">(Decrypt/WSJ)</span></div>
+          <div class="brief"><b>44. AMERICAS &mdash; Standard Chartered cuts Bitcoin year-end forecast to $60k from $100k</b> <span class="s">(Standard Chartered)</span></div>
+          <div class="brief"><b>45. ASIA &mdash; After-race concerts Abu Dhabi: The Chainsmokers + The Script tonight</b> <span class="s">(Yas Marina)</span></div>
+          <div class="brief"><b>46. EUROPE &mdash; Be&#351;ikta&#351; vs Samsunspor, Super Lig, 13:00 UTC</b> <span class="s">(Super Lig)</span></div>
+          <div class="brief"><b>47. AMERICAS &mdash; SNF: Texans (5-6) at Steelers (7-4), 8:20 PM ET</b> <span class="s">(NFL)</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- DATE CHECK -->
+  <div class="dc">
+    <h2>DATE CHECK &mdash; NOT 6 DECEMBER: LEFT OUT &middot; AND NOT YET</h2>
+    <div class="cols">
+      <div class="dccol"><b>LEFT OUT:</b> Reko Diq attack, 8 dead (Dec 4&ndash;5) &middot; Hasan executed, Fort Hood (Dec 5) &middot; Saudi&ndash;Houthi strikes (Dec 5) &middot; MI6: 600k Russians dead (Dec 5) &middot; Kyiv strike, 2 dead (Dec 5) &middot; F-16 downed (Dec 4) &middot; China tunnel fire, 26 dead (Dec 5) &middot; WBBL Sixers win (Dec 5) &middot; England qualify; Iceland debut (Dec 5) &middot; Ghana, S. Africa near WC (Dec 5) &middot; Bolton jailed (Dec 4) &middot; Waltz press sec. (Dec 5) &middot; Gambia vote (Dec 5) &middot; Hadjar pole (Dec 5) &middot; Chess Game 9 draw (Dec 4) &middot; China water cannons (Dec 5) &middot; China satellite test (Dec 1) &middot; Chelsea 3-0 LIV; MUN 3-1 COV; Brentford 1-1 MCI (Dec 5) &middot; 23 migrants drowned, Tunisia (Dec 5) &middot; Russian nuclear blast (Dec 4) &middot; Cuba leaflets &middot; Hezbollah standoff &middot; Greece hack &middot; ICE shooting &middot; Mangione ask (Dec 5) &middot; Papua 62 dead (Dec 4); floods 712 (Dec 2); Cyclone Bertrand (Dec 4) &middot; S. Korea exports $1T (Dec 1) &middot; US skips IMF/WB, G20 (Dec 3) &middot; Henna UNESCO (Dec 3)</div>
+      <div class="dccol"><b>NOT YET:</b> F1 race result (Dec 6, 13:00 UTC) &middot; Chess Game 10 result (Dec 6, 14:00 UTC) &middot; Gambia results tonight (Dec 6) &middot; Shanghai Marathon winners (Dec 6) &middot; Valencia Marathon results (Dec 6, 07:15 UTC) &middot; PL 14:00; NFL 18:00; NBA 20:30 results (Dec 6) &middot; CFP bracket (Dec 6, 17:00 UTC) &middot; Fed decision (Dec 8&ndash;9) &middot; Women&rsquo;s WC draw; PDC Darts open (Dec 11) &middot; G20 Miami (Dec 14&ndash;15); India Winter Session (Dec 21); Serbia vote (Dec 27)</div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="foot">Sources: Reuters &middot; AP &middot; BBC &middot; Formula 1 / FIA &middot; Chess.com / FIDE &middot; World Athletics &middot; ESPN &middot; NFL &middot; NBA &middot; PMO India &middot; BSE &middot; US Labor Dept &middot; stockmarketwatch &middot; WSJ &middot; Cut-off 02:00 UTC &middot; HOW SURE: CONFIRMED &mdash; verified &middot; DEVELOPING &mdash; moving &middot; SCHEDULED &mdash; later</div>
+
+</div>
+</body>
+</html>
